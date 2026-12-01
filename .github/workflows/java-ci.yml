@@ -22,7 +22,15 @@ jobs:
 
     runs-on: ubuntu-latest
  
-    steps:
+     defaults:
+
+      run:
+
+        working-directory: ./jenkins-maven-demo
+
+   
+
+     steps:
  
       # Step 1: Checkout source code
 
